@@ -1,5 +1,14 @@
 # Tota Releases
 
+## v3.9.2 (2026-12-28)
+
+- Tota has a new look across Home, Audio Drop, Analytics, personalisation and Settings, with a compact sidebar and light and dark themes.
+- Returning users see microphone and model controls on Home. New users see a short guide for their first five dictations.
+- Before opening an existing profile, Tota saves an encrypted recovery copy locally. You can export or delete it in Settings → General. Tota removes it on the first launch after seven days.
+- Tota now verifies archived entries before removing them from live history. If saving fails, a warning gives you a way to retry.
+- Release builds ignore old developer switches for recording diagnostic samples.
+
+
 ## v3.9.1 (2026-09-05)
 
 - Fixed: entering a wrong or seat-limited license key no longer removes your existing activation — the new key is checked first and your current license stays put if it fails
