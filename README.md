@@ -1,5 +1,12 @@
 # Tota Releases
 
+## v3.9.3 (2026-12-29)
+
+- Cohere Transcribe 2 Nano brings offline dictation in 14 languages to Tota. Download it once (about 585 MB) in Settings → Models. Your current model stays selected when you update.
+- During setup, choose the built-in Whisper Base, Cohere Nano or Whisper Medium. You can start dictating with Base while your chosen model downloads. Tota switches when the new model is ready and you’ve finished dictating.
+- Settings → Models now shows what each model is good for, its download size and the button to download or load it, all in the same row.
+
+
 ## v3.9.2 (2026-12-28)
 
 - Tota has a new look across Home, Audio Drop, Analytics, personalisation and Settings, with a compact sidebar and light and dark themes.
