@@ -1,5 +1,15 @@
 # Tota Releases
 
+## v3.9.4 (2026-12-30)
+
+- Start dictating while Tota prepares your installed speech model. You can release the shortcut as soon as you finish speaking, even on the first dictation after launch.
+- Whisper Base and Cohere Nano can get ready sooner on Apple silicon Macs with at least 16 GB of memory. Tota automatically uses the lighter startup method if memory is tight.
+- “Audio captured” means recording has stopped. Tota keeps the clip on your Mac and transcribes it when the model is ready. Press Escape while you wait to discard it.
+- If a different app is active when your dictation is ready, Tota treats voice commands as text. With Auto-paste on, the text goes to your clipboard.
+- If a model fails to load, you can retry from Home. For English dictation, “Use Base for now” lets you keep working without changing your saved model.
+- If the microphone captures too little audio, Tota now tells you what to try next. This replaces the technical error you could see with Cohere Nano.
+
+
 ## v3.9.3 (2026-12-29)
 
 - Cohere Transcribe 2 Nano brings offline dictation in 14 languages to Tota. Download it once (about 585 MB) in Settings → Models. Your current model stays selected when you update.
