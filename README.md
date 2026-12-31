@@ -1,5 +1,14 @@
 # Tota Releases
 
+## v3.9.5 (2026-12-31)
+
+- Using an Option shortcut during an existing recording no longer stops or discards it. This also protects a finished clip that’s waiting for the speech model.
+- Wake-word recordings now stop after the silence delay you chose, including delays longer than seven seconds.
+- If Tota can’t switch back to your app after Touch ID, you can choose whether to copy the secure snippet for 30 seconds. A later dictation won’t put the secret back on your clipboard.
+- Tota checks that secure snippet changes have been saved before showing them as complete. If a save fails, you’ll see what happened and can try again.
+- You can enter a renewal key in Settings → About without deactivating your Mac. Tota keeps your previous licence until it has saved the replacement.
+
+
 ## v3.9.4 (2026-12-30)
 
 - Start dictating while Tota prepares your installed speech model. You can release the shortcut as soon as you finish speaking, even on the first dictation after launch.
